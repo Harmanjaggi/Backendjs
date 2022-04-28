@@ -8,7 +8,6 @@ const db_link = 'REDACTED_SECRET';
 
 mongoos.connect(db_link)
     .then(function (db) {
-        // console.log(db);
         console.log('db connect');
     })
     .catch(function (err) {
