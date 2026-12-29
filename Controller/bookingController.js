@@ -1,4 +1,4 @@
-let SK = "REDACTED_SECRET";
+const { STRIPE_SECRET_KEY: SK } = require('../secret');
 const stripe = require('stripe')(SK)
 const planModel = require("../models/planModel");
 const userModel = require("../models/usermodel");

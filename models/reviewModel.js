@@ -1,7 +1,7 @@
 const { default: mongoose } = require('mongoose');
 const mongoos = require('mongoose')
 
-const db_link = 'REDACTED_SECRET';
+const { MONGODB_URI: db_link } = require('../secret');
 
 mongoos.connect(db_link)
     .then(function (db) {

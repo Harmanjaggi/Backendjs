@@ -1,14 +1,15 @@
+const { SMTP_HOST, SMTP_USER, SMTP_PASS } = require("../secret");
 // "use strict";
 const nodemailer = require("nodemailer");
 
 module.exports.sendMail = async function sendMail(str, data) {
   let transporter = nodemailer.createTransport({
-    host: "smtp.ethereal.email",
+    host: SMTP_HOST,
     port: 587,
     secure: false, // true for 465, false for other ports
     auth: {
-      user: "REDACTED_SECRET", // generated ethereal user
-      pass: "REDACTED_SECRET", // generated ethereal password
+      user: SMTP_USER, // generated ethereal user
+      pass: SMTP_PASS, // generated ethereal password
     },
   });
     

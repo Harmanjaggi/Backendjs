@@ -4,7 +4,7 @@ const emailValidator = require("email-validator");
 var crypto = require("crypto-js");
 const bcrypt = require('bcrypt');
 
-const db_link = 'REDACTED_SECRET';
+const { MONGODB_URI: db_link } = require('../secret');
 
 mongoos.connect(db_link)
     .then(function (db) {
